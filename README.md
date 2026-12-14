@@ -30,7 +30,7 @@ Open `http://localhost:8000`. Browser configuration is visible to the user; use 
 
 ## Boundaries and limitations
 
-Reference prices depend on an external API and are not a valuation guarantee. This web explorer is separate from the Python `fipe-data-collector` bulk exporter.
+Reference prices depend on an external API and are not a valuation guarantee.
 
 This is a source snapshot, not a claim of production readiness. Business results, dates and unmeasured performance are intentionally not asserted. Application UI language is preserved.
 
